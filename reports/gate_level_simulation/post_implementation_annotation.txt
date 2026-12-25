@@ -1,0 +1,5 @@
+Archived SDF annotation summary (selected diagnostic lines only).
+
+Annotation completed with 0 Errors and 37 Warnings
+No. of Pathdelays = 676     	 No. of Disabled Pathdelays = 0        Annotated = 100.00% (676/676)
+No. of Tchecks    = 332     	 No. of Disabled Tchecks    = 0        Annotated = 88.86% (295.00/332)

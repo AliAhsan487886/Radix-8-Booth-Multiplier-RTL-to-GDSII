@@ -1,0 +1,7 @@
+Archived Innovus post-route timing table excerpts (setup then hold).
+Global WNS/TNS are in the first numeric column.
+
+|           WNS (ns):|  5.396  |  5.396  |  8.614  |
+|           TNS (ns):|  0.000  |  0.000  |  0.000  |
+|           WNS (ns):|  0.064  |  0.064  |  0.000  |
+|           TNS (ns):|  0.000  |  0.000  |  0.000  |

@@ -1,0 +1,20 @@
+Archived Xcelium RTL output (testbench display lines only).
+Time unit: 10 ps. Original run completed at 190 ns.
+
+t=2500 state=0 iter=0 acc=0000 prod=0000 done=0 busy=0
+t=3500 state=1 iter=0 acc=0000 prod=0000 done=0 busy=1
+t=4500 state=2 iter=0 acc=0000 prod=0000 done=0 busy=1
+t=5500 state=2 iter=1 acc=0027 prod=0027 done=0 busy=1
+t=6500 state=2 iter=2 acc=008f prod=008f done=0 busy=1
+t=7500 state=3 iter=3 acc=008f prod=008f done=1 busy=1
+t=8500 state=0 iter=3 acc=008f prod=008f done=0 busy=0
+t=9500 state=1 iter=3 acc=008f prod=008f done=0 busy=1
+t=10500 state=2 iter=0 acc=0000 prod=0000 done=0 busy=1
+t=11500 state=2 iter=1 acc=ff01 prod=ff01 done=0 busy=1
+t=12500 state=2 iter=2 acc=ff01 prod=ff01 done=0 busy=1
+t=13500 state=3 iter=3 acc=fe01 prod=fe01 done=1 busy=1
+t=14500 state=0 iter=3 acc=fe01 prod=fe01 done=0 busy=0
+t=15500 state=1 iter=3 acc=fe01 prod=fe01 done=0 busy=1
+t=16500 state=2 iter=0 acc=0000 prod=0000 done=0 busy=1
+t=17500 state=2 iter=1 acc=0100 prod=0100 done=0 busy=1
+t=18500 state=2 iter=2 acc=0100 prod=0100 done=0 busy=1

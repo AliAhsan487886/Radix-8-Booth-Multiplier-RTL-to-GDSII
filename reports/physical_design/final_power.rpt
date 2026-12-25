@@ -1,0 +1,83 @@
+*----------------------------------------------------------------------------------------
+*	Innovus 25.14-s080_1 (64bit) 06/25/2026 18:31 (Linux 4.18.0-305.el8.x86_64)
+*	
+*
+* 	Date & Time:	2026-Dec-21 11:13:00 (2026-Dec-21 06:13:00 GMT)
+*
+*----------------------------------------------------------------------------------------
+*
+*	Design: booth8_top
+*
+*	Liberty Libraries used: 
+*        wc: slow_vdd1v0_basicCells.lib (local path omitted)
+*
+*	Power Domain used: 
+*              Rail:        VDD      Voltage:        0.9 
+*
+*       Power View : wc
+*
+*       User-Defined Activity : N.A.
+*
+*       Activity File: N.A.
+*
+*       Hierarchical Global Activity: N.A.
+*
+*       Global Activity: N.A.
+*
+*       Sequential Element Activity: 0.200000
+*
+*       Primary Input Activity: 0.200000
+*
+*       Default icg ratio: N.A.
+*
+*       Global Comb ClockGate Ratio: N.A.
+*
+*	Power Units = 1mW
+*
+*	Time Units = 1e-09 secs 
+*
+*       report_power -outfile reports/final_power.rpt
+*
+-----------------------------------------------------------------------------------------
+
+
+Total Power 
+-----------------------------------------------------------------------------------------
+Total Internal Power:        0.01722038 	   80.6443%
+Total Switching Power:       0.00411980 	   19.2933%
+Total Leakage Power:         0.00001332 	    0.0624%
+Total Power:                 0.02135350 
+-----------------------------------------------------------------------------------------
+
+
+Group                           Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+Sequential                       0.01258   0.0008585    5.18e-06     0.01344       62.95 
+Macro                                  0           0           0           0           0 
+IO                                     0           0           0           0           0 
+Combinational                   0.004642    0.003261   8.142e-06    0.007912       37.05 
+Clock (Combinational)                  0           0           0           0           0 
+Clock (Sequential)                     0           0           0           0           0 
+-----------------------------------------------------------------------------------------
+Total                            0.01722     0.00412   1.332e-05     0.02135         100 
+-----------------------------------------------------------------------------------------
+
+
+Rail                  Voltage   Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+VDD                       0.9    0.01722     0.00412   1.332e-05     0.02135         100 
+
+
+-----------------------------------------------------------------------------------------
+*	Power Distribution Summary: 
+*                Highest Average Power:    u_datapath/mc_q_reg[5] (SDFFRHQX1):        0.0004363 
+*                Highest Leakage Power:    u_datapath/mc_q_reg[3] (SDFFRHQX1):        1.739e-07 
+*          Total Cap:      3.94955e-13 F
+*          Total instances in design:   229
+*          Total instances in design with no power:     0
+*          Total instances in design with no activity:     0
+*          Total Fillers and Decap:     0
+-----------------------------------------------------------------------------------------
+

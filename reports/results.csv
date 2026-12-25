@@ -1,0 +1,28 @@
+metric,stage,value,unit,evidence,qualification
+clock_period,design,10,ns,reports/synthesis/clocks.rpt,"100 MHz target, not measured maximum frequency"
+functional_cells,synthesis,218,cells,reports/synthesis/qor.rpt,"37 sequential, 181 combinational"
+functional_area,synthesis,586.188,um^2,reports/synthesis/area.rpt,Library cell area
+setup_slack,synthesis,5.7374,ns,reports/synthesis/qor.rpt,5737.4 ps converted to ns
+total_power,synthesis,21.5536,uW,reports/synthesis/power.rpt,Estimated power
+functional_cells,post-route,229,cells,reports/physical_design/final_area.rpt,Excludes fillers
+functional_area,post-route,603.972,um^2,reports/physical_design/final_area.rpt,Reported functional area
+setup_slack,post-route,5.396,ns,reports/physical_design/postroute_timing_summary.txt,Global WNS
+hold_slack,post-route,0.064,ns,reports/physical_design/postroute_timing_summary.txt,Global WNS
+setup_tns,post-route,0,ns,reports/physical_design/postroute_timing_summary.txt,Global TNS
+hold_tns,post-route,0,ns,reports/physical_design/postroute_timing_summary.txt,Global TNS
+total_power,post-route,21.3535,uW,reports/physical_design/final_power.rpt,"0.2 default activity, 0.9V supply"
+static_vdd_min,post-route,0.899982,V,reports/physical_design/static_ir_drop.txt,Static analysis
+static_vdd_drop,post-route,18,uV,reports/physical_design/static_ir_drop.txt,0.9V - 0.899982V
+drc_violations,post-route,0,count,reports/physical_design/drc.rpt,Innovus check_drc
+connectivity_problems,post-route,0,count,reports/physical_design/connectivity.rpt,Innovus check_connectivity
+removal_slack,Tempus before,-0.04,ns,reports/sta/before_fix_hold.rpt,Asynchronous reset removal
+removal_violations,Tempus before,37,checks,reports/sta/before_fix_violators.rpt,Asynchronous reset removal
+setup_slack,Tempus after,5.398,ns,reports/sta/after_fix_setup.rpt,Conditional 1 ns minimum arrival assumption
+hold_slack,Tempus after,0.064,ns,reports/sta/after_fix_hold.rpt,Conditional 1 ns minimum arrival assumption
+pulse_width_untested,Tempus after,37,checks,reports/sta/after_fix_coverage.rpt,Coverage incomplete
+selected_bus_delay,synthesis GLS,290,ps,docs/images/gls-post-synthesis.png,Settled FF01 bus value after clock transition
+selected_bus_delay,implementation GLS,260,ps,docs/images/gls-post-implementation.png,Settled FF01 bus value after clock transition
+path_delay_annotation,synthesis GLS,100,%,reports/gate_level_simulation/post_synthesis_annotation.txt,665/665
+path_delay_annotation,implementation GLS,100,%,reports/gate_level_simulation/post_implementation_annotation.txt,676/676
+timing_check_annotation,synthesis GLS,55.42,%,reports/gate_level_simulation/post_synthesis_annotation.txt,184/332
+timing_check_annotation,implementation GLS,88.86,%,reports/gate_level_simulation/post_implementation_annotation.txt,295/332

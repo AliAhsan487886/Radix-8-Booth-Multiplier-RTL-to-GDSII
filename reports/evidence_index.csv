@@ -1,0 +1,31 @@
+Public file,Original report basename,Treatment
+reports/synthesis/area.rpt,synthesis__reports__report_area.rpt,Selected report; machine metadata stripped as needed
+reports/synthesis/clocks.rpt,synthesis__reports__report_clocks.rpt,Selected report; machine metadata stripped as needed
+reports/synthesis/gates.rpt,synthesis__reports__report_gates.rpt,Selected report; machine metadata stripped as needed
+reports/synthesis/power.rpt,synthesis__reports__report_power.rpt,Selected report; machine metadata stripped as needed
+reports/synthesis/qor.rpt,synthesis__reports__report_qor.rpt,Selected report; machine metadata stripped as needed
+reports/synthesis/timing.rpt,synthesis__reports__report_timing.rpt,Selected report; machine metadata stripped as needed
+reports/synthesis/timing_cq.rpt,synthesis__reports__report_timing_cq.rpt,Selected report; machine metadata stripped as needed
+reports/physical_design/final_area.rpt,physical_design__reports__final_area.rpt,Selected report; machine metadata stripped as needed
+reports/physical_design/final_power.rpt,physical_design__reports__final_power.rpt,Selected report; machine metadata stripped as needed
+reports/physical_design/postroute_setup.rpt,physical_design__reports__booth8_timing_postroute.rpt,Selected report; machine metadata stripped as needed
+reports/physical_design/drc.rpt,physical_design__booth8_top.geom.rpt,Selected report; machine metadata stripped as needed
+reports/physical_design/connectivity.rpt,physical_design__booth8_top.conn.rpt,Selected report; machine metadata stripped as needed
+reports/physical_design/static_ir_drop.txt,physical_design__run1__VDD_25C_avg_1__results,Selected report; machine metadata stripped as needed
+reports/sta/before_fix_hold.rpt,STA__tempus_reports__before_fix_hold.rpt,Selected report; machine metadata stripped as needed
+reports/sta/before_fix_violators.rpt,STA__tempus_reports__before_fix_violators.rpt,Selected report; machine metadata stripped as needed
+reports/sta/after_fix_setup.rpt,STA__tempus_reports__after_fix_setup.rpt,Selected report; machine metadata stripped as needed
+reports/sta/after_fix_hold.rpt,STA__tempus_reports__after_fix_hold.rpt,Selected report; machine metadata stripped as needed
+reports/sta/after_fix_violators.rpt,STA__tempus_reports__after_fix_violators.rpt,Selected report; machine metadata stripped as needed
+reports/sta/after_fix_coverage.rpt,STA__tempus_reports__after_fix_coverage.rpt,Selected report; machine metadata stripped as needed
+reports/sta/after_fix_clocks.rpt,STA__tempus_reports__after_fix_clocks.rpt,Selected report; machine metadata stripped as needed
+reports/sta/setup_late.rpt,STA__tempus_reports__setup_late.rpt,Selected report; machine metadata stripped as needed
+reports/sta/hold_early.rpt,STA__tempus_reports__hold_early.rpt,Selected report; machine metadata stripped as needed
+reports/sta/clocks.rpt,STA__tempus_reports__clocks.rpt,Selected report; machine metadata stripped as needed
+reports/sta/coverage.rpt,STA__tempus_reports__coverage.rpt,Selected report; machine metadata stripped as needed
+reports/gate_level_simulation/post_synthesis_output.txt,run_synth_sdf.log,Only whitelisted lines
+reports/gate_level_simulation/post_synthesis_annotation.txt,run_synth_sdf.log,Only whitelisted lines
+reports/gate_level_simulation/post_implementation_output.txt,run_impl_sdf.log,Only whitelisted lines
+reports/gate_level_simulation/post_implementation_annotation.txt,run_impl_sdf.log,Only whitelisted lines
+reports/rtl/printed_output.txt,xrun.log,17 whitelisted stimulus-output lines
+reports/physical_design/postroute_timing_summary.txt,innovus.log2,4 whitelisted WNS/TNS table rows
