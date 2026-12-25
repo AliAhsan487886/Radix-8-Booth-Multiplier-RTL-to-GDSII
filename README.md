@@ -59,20 +59,24 @@ The controller sequences the datapath through **Idle → Load → Booth8Step (th
 
 Although the RTL declares a width parameter, the controller has a fixed three-step sequence. The documented project configuration is eight-bit unsigned multiplication.
 
-## Implementation methodology
+## ASIC implementation flow
 ```mermaid
-graph LR
-    A[SystemVerilog RTL] --> B[RTL Simulation - Xcelium]
-    B --> C[Logic Synthesis - Genus]
-    C --> D[Floorplanning and Power Planning]
-    D --> E[Placement]
-    E --> F[Clock Tree Synthesis]
-    F --> G[Routing and RC Extraction]
-    G --> H[Physical Verification]
-    H --> I[Static Timing Analysis - Tempus]
-    H --> J[Gate-Level Simulation]
-    H --> K[Power and IR Drop Analysis]
-    H --> L[GDSII Export]
+flowchart LR
+    A["SystemVerilog RTL"] --> B["RTL simulation (Xcelium)"]
+    B --> C["Logic synthesis (Genus)"]
+    C --> D["Floorplan, pins and power network (Innovus)"]
+    D --> E["Placement and CTS"]
+    E --> F["Routing, RC extraction and physical verification"]
+    F --> G["Static timing analysis (Tempus)"]
+    C --> H["Post-synthesis gate-level simulation"]
+    F --> I["Post-implementation gate-level simulation"]
+    F --> J["Power and static rail analysis"]
+    F --> K["Design-only GDSII export"]
+    G --> L["Results and limitations"]
+    H --> L
+    I --> L
+    J --> L
+    K --> L
 ```
 
 | Flow stage | Tools / methods |
