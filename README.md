@@ -60,20 +60,19 @@ The controller sequences the datapath through **Idle → Load → Booth8Step (th
 Although the RTL declares a width parameter, the controller has a fixed three-step sequence. The documented project configuration is eight-bit unsigned multiplication.
 
 ## Implementation methodology
-
 ```mermaid
-flowchart TD
-    A["SystemVerilog RTL"] --> B["RTL simulation — Xcelium"]
-    B --> C["Synthesis and SDC — Genus"]
-    C --> D["Floorplan, pins and power grid — Innovus"]
-    D --> E["Placement and clock tree synthesis"]
-    E --> F["Detailed routing and RC extraction"]
-    F --> G["Physical verification / DRC ECO"]
-    C --> H["Post-synthesis gate-level simulation"]
-    G --> I["Post-route gate-level simulation"]
-    G --> J["Tempus setup / hold and reset checks"]
-    G --> K["Power and static rail analysis"]
-    G --> L["Design-only GDSII export"]
+graph TD
+    A[SystemVerilog RTL] --> B[RTL Simulation - Xcelium]
+    B --> C[Logic Synthesis - Genus]
+    C --> D[Floorplanning and Power Planning]
+    D --> E[Placement]
+    E --> F[Clock Tree Synthesis]
+    F --> G[Routing and RC Extraction]
+    G --> H[Physical Verification]
+    H --> I[Static Timing Analysis - Tempus]
+    H --> J[Gate-Level Simulation]
+    H --> K[Power and IR Drop Analysis]
+    H --> L[GDSII Export]
 ```
 
 | Flow stage | Tools / methods |
