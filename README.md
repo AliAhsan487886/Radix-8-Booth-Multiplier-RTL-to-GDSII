@@ -61,7 +61,7 @@ Although the RTL declares a width parameter, the controller has a fixed three-st
 
 ## Implementation methodology
 ```mermaid
-graph TD
+graph LR
     A[SystemVerilog RTL] --> B[RTL Simulation - Xcelium]
     B --> C[Logic Synthesis - Genus]
     C --> D[Floorplanning and Power Planning]
